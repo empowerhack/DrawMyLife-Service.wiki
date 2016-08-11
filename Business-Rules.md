@@ -28,16 +28,23 @@
 **Business rules collected so far:**
 
 A user requires a login to access the Draw My Life upload portal. 
+
 A user must add an image (as a minimum) in order to create a new post (marked 'pending'). 
+
 A user must complete all mandatory fields in order to complete the post issue #49).
 * image
 * description of drawing 
 * subject matter e.g. stage of journey
 * mood rating
 * country drawing was created in
+
 A user can edit a post (including the image) as many times as they wish.
+
 If a user cancels a new post before creating it, the post will not appear to other users [assumption - not currently available]. Relates to BR 'A post must have a status - pending or complete.'
+
 If a user cancels a new post before editing it, the edits will not appear to other users [available].
+
 A post must not be deleted if the user who uploaded it becomes inactive.
+
 A post must have a status - pending or complete.
 
