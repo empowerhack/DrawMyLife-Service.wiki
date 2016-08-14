@@ -6,7 +6,7 @@ Treat this as a living document. Assumptions are likely to change over time, fol
 
 We should ideally mark a rule 'complete' when it has been validated.  
 
-Business rules are divided into six sections:  
+Business rules are divided into six sections. There is a separate page for each. 
 *  Org structure and roles  
 *  Managing an org and its users  
 *  Managing drawings - upload and editing  
