@@ -11,7 +11,7 @@ Stages
 1.1 Pilot in Serbia
 1.2 
 
-2 Campaign tool
+2 Campaign tool  
 2.1 Agree strategy and focus of campaign
 
 2.2 Agree what data points to expose first
