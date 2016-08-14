@@ -1,6 +1,6 @@
 # Project definition
 
-# Business rules
+# [Business rules](https://github.com/empowerhack/DrawMyLife-Service/wiki/Business-Rules) 
 
 ## Category 1
 
