@@ -1,0 +1,5 @@
+# Business rules
+
+## Organizations
+
+### Individuals
